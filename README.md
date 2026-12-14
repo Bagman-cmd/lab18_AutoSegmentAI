@@ -49,8 +49,3 @@ jupyter notebook lab18_complete.ipynb
 - Python 3.10+
 - `numpy >= 1.24`, `pandas >= 2.0`, `scikit-learn >= 1.3`
 - `matplotlib >= 3.7`, `seaborn >= 0.12`, `joblib >= 1.3`, `ipywidgets >= 8.0`
-
-## Автор
-
-- **Студент:** [Фамилия И. О.], группа [Номер группы]
-- **Дисциплина:** [Название дисциплины], 2026
